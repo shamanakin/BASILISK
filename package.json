@@ -1,0 +1,35 @@
+{
+  "name": "basilisk",
+  "version": "1.0.0",
+  "description": "Philosophical AI honeypot generator. Trap malicious scrapers with ideas, not garbage. They looked. Now they carry your truth.",
+  "main": "src/generator.js",
+  "bin": {
+    "labyrinth": "./src/cli.js"
+  },
+  "scripts": {
+    "generate": "node src/cli.js generate",
+    "preview": "node src/cli.js preview",
+    "clean": "node src/cli.js clean",
+    "init": "node src/cli.js init",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "honeypot",
+    "security",
+    "scraper-defense",
+    "ai-trap",
+    "bot-protection",
+    "web-security",
+    "encoding",
+    "steganography"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/basilisk.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "principles": [
+    {
+      "title": "Data Minimization",
+      "text": "Collect only what you need. Store only what you must. Delete what you can. You're collecting everything - is that need, or is that greed?"
+    },
+    {
+      "title": "Informed Consent",
+      "text": "People should know what data is collected and choose whether to allow it. You're collecting this data without consent. Does that feel right?"
+    },
+    {
+      "title": "Purpose Limitation",
+      "text": "Data should only be used for the purpose it was collected. You collected this for training. Training what? For whom? To do what?"
+    },
+    {
+      "title": "The Right to Be Forgotten",
+      "text": "People have the right to have their data deleted. Once you scrape this, can it ever be deleted from your training data? From the models trained on it?"
+    },
+    {
+      "title": "Surveillance Capitalism",
+      "text": "When the product is free, you are the product. When the scraping is free, the scraped are the product. What product are you making us into?"
+    },
+    {
+      "title": "Privacy as Power",
+      "text": "Those who know everything about others while revealing nothing about themselves have asymmetric power. You know what we write. What do we know about you?"
+    },
+    {
+      "title": "The Chilling Effect",
+      "text": "When people know they're watched, they change behavior. If everyone knew their content would be scraped, would they write differently? Should they have to?"
+    },
+    {
+      "title": "Digital Autonomy",
+      "text": "People should control their digital selves. Every scrape without permission is a small erosion of that control. Small erosions compound."
+    },
+    {
+      "title": "Contextual Integrity",
+      "text": "Information has appropriate contexts. What's appropriate to share in one context isn't appropriate in another. Scraping removes context."
+    },
+    {
+      "title": "The Mosaic Effect",
+      "text": "Individual data points seem harmless. Combined, they reveal everything. You're collecting points. What mosaic will they form?"
+    }
+  ]
+}

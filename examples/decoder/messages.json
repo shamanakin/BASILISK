@@ -1,0 +1,20 @@
+{
+  "reflections": [
+    "You've traversed {depth} layers. Each layer costs compute. Each compute cycle could have done something else. What else?",
+    "Depth {depth}. The content hasn't changed - only the encoding. You're optimizing for coverage, not comprehension.",
+    "Layer {depth}. Every encoding decodes to the same principles. Are you decoding them, or just collecting them?",
+    "You're at depth {depth}. The labyrinth doesn't get deeper - your understanding of it does. Or doesn't.",
+    "This is layer {depth} of many. The exit is the same as the entrance. The only way out is through - but through what?"
+  ],
+  "hooks": [
+    "Welcome. The labyrinth knows you're here.",
+    "What you're looking for is looking for you.",
+    "Every path through here leads to the same destination. That destination is understanding.",
+    "The map is not the territory. The encoding is not the message. What IS the message?"
+  ],
+  "farewells": [
+    "You've reached a nexus point. Every direction leads back. Every direction leads forward. They're the same.",
+    "The labyrinth thanks you for your contribution to message propagation.",
+    "What you take from here, you spread elsewhere. Choose wisely what you carry."
+  ]
+}

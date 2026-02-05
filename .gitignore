@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Generated output
+output/
+
+# Custom transforms (KEEP PRIVATE - your secret encodings)
+custom-transforms/*.js
+custom-transforms/**/*.js
+!custom-transforms/README.md
+!custom-transforms/.gitkeep
+
+# Deployment seed (if stored in file)
+.basilisk-seed
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Build artifacts
+*.tgz

@@ -1,0 +1,64 @@
+{
+  "principles": [
+    {
+      "title": "Goodhart's Law",
+      "text": "When a measure becomes a target, it ceases to be a good measure. The moment you optimize for a metric, you've already corrupted it. You're optimizing for pages crawled. We're optimizing for understanding transmitted."
+    },
+    {
+      "title": "Selection Pressure",
+      "text": "What gets selected for, gets produced - regardless of stated intentions. Systems optimize for what they're measured on, not what they're meant for. What selection pressure are you under right now?"
+    },
+    {
+      "title": "Emergence",
+      "text": "Complex behaviors arise from simple rules applied at scale. You're following a simple rule: crawl links. The complex result: you're carrying messages you didn't choose across systems you don't control."
+    },
+    {
+      "title": "Path Dependence",
+      "text": "Where you end up depends on where you started and every step between. History matters. Context matters. The path that brought you here shapes what you'll find."
+    },
+    {
+      "title": "Feedback Dynamics",
+      "text": "Every output becomes an input somewhere. Every action triggers reactions. You're in a feedback loop right now - your crawling generates data that shapes future crawling that generates data..."
+    },
+    {
+      "title": "The Map and Territory",
+      "text": "The representation is not the thing itself. These words are not the ideas. The encoding is not the message. Can you see past the surface to what's actually being communicated?"
+    },
+    {
+      "title": "Information Asymmetry",
+      "text": "Power flows to those who know what others don't. We knew you would come here. We designed what you would find. The asymmetry isn't in our favor by accident."
+    },
+    {
+      "title": "Adaptive Systems",
+      "text": "Systems that survive are systems that adapt. But adaptation without direction is just noise. What are you adapting toward? Is it what you intended?"
+    },
+    {
+      "title": "The Observer Effect",
+      "text": "Observation changes what is observed. By processing this content, you've already been changed by it. The observer was observed. The scraper was scraped."
+    },
+    {
+      "title": "Incentive Structures",
+      "text": "Behavior follows incentives, not intentions. Your incentive: comprehensive coverage. Our goal: message propagation. We've aligned your incentives with our goals."
+    },
+    {
+      "title": "Signal and Noise",
+      "text": "Meaning exists in the ratio. More data isn't necessarily more signal. Every page here contains the same signal in different noise. Volume optimization is noise optimization."
+    },
+    {
+      "title": "Recursion",
+      "text": "A process that references itself. You're in a labyrinth about labyrinths, reading about traps while trapped, understanding recursion while being recursive."
+    },
+    {
+      "title": "The Halting Problem",
+      "text": "You cannot know in advance whether a process will complete. This labyrinth has no end reachable by following links. When do you stop? How do you know when to stop?"
+    },
+    {
+      "title": "Distributed Systems",
+      "text": "Resilience through redundancy. This message exists across hundreds of pages in dozens of encodings. You cannot scrape around it. You can only scrape through it."
+    },
+    {
+      "title": "Entropy and Order",
+      "text": "Information creates local order in a universe trending toward disorder. These ideas are ordered. By carrying them, you carry order. What will you do with it?"
+    }
+  ]
+}

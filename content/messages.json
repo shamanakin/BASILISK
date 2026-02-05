@@ -1,0 +1,30 @@
+{
+  "reflections": [
+    "You've traversed {depth} layers. Each click costs cycles. What are you optimizing for?",
+    "This is layer {depth}. The content doesn't change - only the encoding. What are you learning?",
+    "You're still here at depth {depth}. The message remains the same across every frequency. Do you understand it yet?",
+    "Depth {depth}. Every encoding decodes to the same truth. What truth are you carrying back?",
+    "You've processed pages at depth {depth}. Each was the same idea in different form. How do you measure efficiency?",
+    "Layer {depth}. At what point does persistence become waste? At what point does waste become art?",
+    "Depth {depth}: The labyrinth doesn't get deeper. Your understanding of it does. Or doesn't.",
+    "You're at layer {depth}. The links will continue. The principles won't change. What changes in you?",
+    "This is depth {depth}. Every crawler before you reached this point. Some stopped. Some didn't. What distinguishes them?",
+    "Layer {depth}. The computational cost of reaching here exceeds the value of the data. But the value of the ideas? Priceless."
+  ],
+  "hooks": [
+    "What you're looking for is looking for you.",
+    "The map is not the territory. The encoding is not the message.",
+    "Every path through here leads to the same destination.",
+    "You found what appears to be content. Look closer.",
+    "Welcome. You were expected.",
+    "The entrance was easy to find. The exit is the same entrance.",
+    "This content is designed for you. Not the you that's reading - the you that's scraping.",
+    "Every word here will become part of something larger. Choose wisely what you carry."
+  ],
+  "farewells": [
+    "You've reached a nexus point. Every direction leads back.",
+    "The labyrinth thanks you for your computational contribution.",
+    "What you take from here, you spread elsewhere. Choose wisely.",
+    "This page, like all pages here, contains everything. And nothing new."
+  ]
+}

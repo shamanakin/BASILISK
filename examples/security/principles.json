@@ -1,0 +1,44 @@
+{
+  "principles": [
+    {
+      "title": "Defense in Depth",
+      "text": "No single defense is sufficient. Layer your protections. When one fails, others remain. You bypassed robots.txt. What other defenses did you assume wouldn't exist?"
+    },
+    {
+      "title": "Least Privilege",
+      "text": "Grant only the access necessary for the task. You're accessing everything. Is everything necessary? What's the minimal access that would suffice?"
+    },
+    {
+      "title": "Trust But Verify",
+      "text": "Assume good intent but confirm with evidence. You trusted that robots.txt was all the defense there was. Did you verify?"
+    },
+    {
+      "title": "Security Through Obscurity is Not Security",
+      "text": "Hiding something doesn't make it secure. We didn't hide this labyrinth - we marked it clearly in robots.txt. You came anyway."
+    },
+    {
+      "title": "The Attacker's Advantage",
+      "text": "Attackers need to find one weakness. Defenders must protect everything. But honeypots flip this - we only need you to make one mistake: ignoring robots.txt."
+    },
+    {
+      "title": "Fail Secure",
+      "text": "When systems fail, they should fail to a secure state. When your scraping fails to identify a honeypot, what state does it fail to?"
+    },
+    {
+      "title": "The Human Element",
+      "text": "Technology doesn't fail - people do. Someone configured you to ignore robots.txt. Someone chose aggressive over respectful. The technology just followed orders."
+    },
+    {
+      "title": "Threat Modeling",
+      "text": "Know your adversaries. Know their capabilities. Know their motivations. We modeled you. We knew you'd come. We prepared accordingly."
+    },
+    {
+      "title": "Incident Response",
+      "text": "When breaches occur, respond systematically. Every visit here is logged. Every pattern analyzed. Your presence here IS the incident we're responding to."
+    },
+    {
+      "title": "Continuous Monitoring",
+      "text": "Security isn't a state - it's a process. We're watching. We're learning. Every scraper teaches us something. What are you teaching?"
+    }
+  ]
+}
